@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.bin
+*.npy
+*.npz
+.env
+.venv/
+venv/
+.vscode/
+.claude/
+.idea/
+*.csv
+results/
+checkpoints/
+.DS_Store

@@ -1,0 +1,7 @@
+torch>=2.0
+transformer-lens>=2.0
+transformers
+scikit-learn
+pandas
+matplotlib
+numpy
